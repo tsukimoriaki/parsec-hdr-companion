@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="src/ParsecSdrCompanion/Assets/companion.svg" width="88" alt="Parsec SDR 亮度助手图标">
-  <h1>Parsec SDR 亮度助手</h1>
-  <p>为 Parsec 串流自动调节 Windows 的 SDR 内容亮度。</p>
-  <p><a href="https://github.com/tsukimoriaki/parsec-sdr-companion/releases/latest"><strong>下载 Windows x64 便携版</strong></a> · <a href="README.en.md">English</a></p>
+  <img src="src/ParsecHdrCompanion/Assets/companion.svg" width="88" alt="Parsec HDR Companion 图标">
+  <h1>Parsec HDR Companion</h1>
+  <p>在开启 HDR 的 Windows 主机上，随 Parsec 连接和断开自动调节 SDR 内容亮度。</p>
+  <p><a href="https://github.com/tsukimoriaki/parsec-hdr-companion/releases/latest"><strong>下载 Windows x64 便携版</strong></a> · <a href="README.en.md">English</a></p>
 </div>
 
 当主机开启 HDR 时，过高的 SDR 白电平可能会让 Parsec 画面显得过曝。助手在访客连接时应用你的亮度预设，最后一位访客断开后恢复连接前的亮度，或应用你指定的断开预设。整个过程保留 Windows HDR 设置。
@@ -14,7 +14,7 @@
 
 ## 快速开始
 
-1. 在 [Releases](https://github.com/tsukimoriaki/parsec-sdr-companion/releases/latest) 下载 Windows x64 ZIP，解压到可写目录，运行 `ParsecSdrAot.exe`。请保留同目录的 DLL。
+1. 在 [Releases](https://github.com/tsukimoriaki/parsec-hdr-companion/releases/latest) 下载 Windows x64 ZIP，解压到可写目录，运行 `ParsecHdrCompanion.exe`。请保留同目录的 DLL。
 2. 选择已开启 HDR 的显示器。填写连接亮度，也可以先点「预览 5 秒」试一下效果。
 3. 点「启用自动切换」。关闭设置窗口后，托盘会继续监听 Parsec。点红色的「暂停自动切换」可以停止自动调节并恢复当前会话的原始亮度。
 
@@ -36,7 +36,7 @@ Windows 11 x64 已实机验证。Windows 10 22H2 的 HDR 支持仍待实机验�
 构建需要 .NET 10 SDK、Visual Studio 的「使用 C++ 的桌面开发」组件和 Windows SDK。发布包采用 Native AOT，运行时可直接解压使用。
 
 ```powershell
-dotnet publish .\src\ParsecSdrCompanion\ParsecSdrAot.csproj -c Release -r win-x64 -p:PublishAot=true -o .\artifacts\win-x64
+dotnet publish .\src\ParsecHdrCompanion\ParsecHdrCompanion.csproj -c Release -r win-x64 -p:PublishAot=true -o .\artifacts\win-x64
 ```
 
 `tools/Test-Brightness.ps1` 可在独立测试目录用模拟 Parsec 日志和真实 HDR 屏幕验证亮度恢复。

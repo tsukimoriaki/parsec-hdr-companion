@@ -1,7 +1,7 @@
 param([Parameter(Mandatory)][string]$ApplicationDirectory)
 $ErrorActionPreference = 'Stop'
 
-$exe = [IO.Path]::Combine($ApplicationDirectory, 'ParsecSdrAot.exe')
+$exe = [IO.Path]::Combine($ApplicationDirectory, 'ParsecHdrCompanion.exe')
 $response = [IO.Path]::Combine($ApplicationDirectory, 'command-result.json')
 $selection = [IO.Path]::Combine($ApplicationDirectory, 'test-selection.json')
 $parsecLog = [IO.Path]::Combine($ApplicationDirectory, 'parsec-test.log')

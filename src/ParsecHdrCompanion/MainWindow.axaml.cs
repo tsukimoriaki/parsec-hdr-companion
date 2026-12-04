@@ -4,10 +4,9 @@ using Avalonia.Controls.Primitives;
 using Avalonia.Markup.Xaml;
 using Avalonia.Platform.Storage;
 using Avalonia.Threading;
-using ParsecSdrCompanion;
 using System.Globalization;
 
-namespace ParsecSdrAot;
+namespace ParsecHdrCompanion;
 
 public sealed partial class MainWindow : Window
 {

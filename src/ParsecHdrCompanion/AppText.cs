@@ -1,6 +1,6 @@
 using System.Globalization;
 
-namespace ParsecSdrAot;
+namespace ParsecHdrCompanion;
 
 internal enum TextId
 {
@@ -28,7 +28,7 @@ internal static class AppText
     {
         var (chinese, english) = id switch
         {
-            TextId.AppTitle => ("Parsec SDR 亮度助手", "Parsec SDR Companion"),
+            TextId.AppTitle => ("Parsec HDR Companion", "Parsec HDR Companion"),
             TextId.SettingsTitle => ("亮度设置", "Brightness settings"),
             TextId.Connecting => ("连接后台中…", "Connecting to tray…"),
             TextId.WaitingForWorker => ("等待托盘后台", "Waiting for tray process"),

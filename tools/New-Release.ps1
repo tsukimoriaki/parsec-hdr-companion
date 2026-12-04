@@ -6,11 +6,15 @@ param(
 $ErrorActionPreference = 'Stop'
 $repository = Split-Path -Parent $PSScriptRoot
 if (!$PublishedDirectory) { $PublishedDirectory = Join-Path $repository 'artifacts\win-x64' }
-if (!$OutputPath) { $OutputPath = Join-Path $repository 'artifacts\ParsecSdrCompanion-1.0-win-x64.zip' }
+if (!$OutputPath) {
+    $project = [xml][IO.File]::ReadAllText((Join-Path $repository 'src\ParsecHdrCompanion\ParsecHdrCompanion.csproj'))
+    $version = $project.Project.PropertyGroup.Version
+    $OutputPath = Join-Path $repository "artifacts\ParsecHdrCompanion-$version-win-x64.zip"
+}
 
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $manifest = [ordered]@{}
-foreach ($binary in 'ParsecSdrAot.exe', 'libSkiaSharp.dll', 'libHarfBuzzSharp.dll') {
+foreach ($binary in 'ParsecHdrCompanion.exe', 'libSkiaSharp.dll', 'libHarfBuzzSharp.dll') {
     $manifest[$binary] = Join-Path $PublishedDirectory $binary
 }
 $manifest['QuickStart.md'] = Join-Path $repository 'docs\QuickStart.md'

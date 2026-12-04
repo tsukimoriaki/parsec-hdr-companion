@@ -4,7 +4,7 @@ using System.IO.Pipes;
 using System.Text.Json;
 using System.Text.Json.Serialization.Metadata;
 
-namespace ParsecSdrAot;
+namespace ParsecHdrCompanion;
 
 internal static class WorkerChannel
 {

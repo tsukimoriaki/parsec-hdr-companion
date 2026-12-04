@@ -4,7 +4,7 @@ using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Markup.Xaml;
 using Avalonia.Styling;
 
-namespace ParsecSdrAot;
+namespace ParsecHdrCompanion;
 
 internal static class SettingsApplication
 {

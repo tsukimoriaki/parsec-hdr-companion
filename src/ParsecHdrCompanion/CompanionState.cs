@@ -2,9 +2,8 @@ using System.Text.Json;
 using System.Text.Json.Serialization;
 using System.Text.Json.Serialization.Metadata;
 using Microsoft.Win32;
-using ParsecSdrCompanion;
 
-namespace ParsecSdrAot;
+namespace ParsecHdrCompanion;
 
 internal sealed record CompanionSettings
 {
@@ -160,7 +159,7 @@ internal static class Levels
 internal static class LoginStartup
 {
     private const string RunKey = @"Software\Microsoft\Windows\CurrentVersion\Run";
-    private const string Entry = "ParsecSdrCompanion";
+    private const string Entry = "ParsecHdrCompanion";
     private static string Command => $"\"{Environment.ProcessPath}\" --background";
 
     internal static bool IsEnabled()

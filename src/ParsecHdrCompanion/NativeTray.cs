@@ -4,12 +4,12 @@ using System.Diagnostics;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 
-namespace ParsecSdrAot;
+namespace ParsecHdrCompanion;
 
 // The worker only creates a hidden Win32 message window. Avalonia starts in the settings process.
 internal sealed class NativeTray(CompanionWorker worker) : IDisposable
 {
-    private const string ClassName = "ParsecSdrAvalonia.Worker";
+    private const string ClassName = "ParsecHdrCompanion.Worker";
     private const uint DispatchMessageId = 0x8001;
     private const uint TrayMessageId = 0x8002;
     private const uint CloseMessage = 0x0010;
@@ -158,7 +158,7 @@ internal sealed class NativeTray(CompanionWorker worker) : IDisposable
         Flags = 0x01 | 0x02 | 0x04,
         Callback = TrayMessageId,
         Icon = icon,
-        Tip = "Parsec SDR · " + worker.Status
+        Tip = AppText.Get(TextId.AppTitle) + " · " + worker.Status
     };
 
     private void ContextMenu()

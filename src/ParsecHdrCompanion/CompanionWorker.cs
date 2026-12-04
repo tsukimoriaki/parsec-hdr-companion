@@ -1,7 +1,6 @@
 using System.Diagnostics;
-using ParsecSdrCompanion;
 
-namespace ParsecSdrAot;
+namespace ParsecHdrCompanion;
 
 internal sealed class CompanionWorker : IDisposable
 {

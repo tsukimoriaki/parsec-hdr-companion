@@ -1,7 +1,7 @@
 using System.Globalization;
 using Avalonia.Controls;
 
-namespace ParsecSdrAot;
+namespace ParsecHdrCompanion;
 
 public sealed class PercentTextBox : TextBox
 {

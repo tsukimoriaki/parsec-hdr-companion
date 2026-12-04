@@ -4,9 +4,8 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Runtime.InteropServices;
-using ParsecSdrAot;
 
-namespace ParsecSdrCompanion
+namespace ParsecHdrCompanion
 {
     internal sealed class DisplayTarget
     {

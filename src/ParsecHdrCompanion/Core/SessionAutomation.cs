@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace ParsecSdrCompanion
+namespace ParsecHdrCompanion
 {
     internal sealed class SessionAutomation
     {

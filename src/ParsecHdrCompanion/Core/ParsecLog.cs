@@ -8,7 +8,7 @@ using System.Text;
 using System.Text.RegularExpressions;
 using Microsoft.Win32.SafeHandles;
 
-namespace ParsecSdrCompanion
+namespace ParsecHdrCompanion
 {
     internal sealed class GuestEvent
     {

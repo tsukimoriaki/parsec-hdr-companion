@@ -3,7 +3,7 @@ using System.Text.Json;
 
 [assembly: SupportedOSPlatform("windows10.0.19045")]
 
-namespace ParsecSdrAot;
+namespace ParsecHdrCompanion;
 
 internal static class Program
 {
@@ -18,6 +18,7 @@ internal static class Program
         bool background = args.Contains("--background");
         try
         {
+            // Keep the session lock shared with earlier versions so only one worker controls brightness.
             using var instance = new Mutex(true, @"Local\ParsecSdrCompanion", out var created);
             if (!created)
             {
