@@ -1,0 +1,65 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ParsecSdrAot.App"
+             RequestedThemeVariant="Default">
+  <Application.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.ThemeDictionaries>
+        <ResourceDictionary x:Key="Light">
+          <SolidColorBrush x:Key="WindowSurface">#FAFBFC</SolidColorBrush>
+          <SolidColorBrush x:Key="InsetSurface">#EFF2F6</SolidColorBrush>
+          <SolidColorBrush x:Key="DividerBrush">#DDE3EA</SolidColorBrush>
+          <SolidColorBrush x:Key="Ink">#1C2634</SolidColorBrush>
+          <SolidColorBrush x:Key="SecondaryInk">#516074</SolidColorBrush>
+          <SolidColorBrush x:Key="AccentInk">#205DA8</SolidColorBrush>
+        </ResourceDictionary>
+        <ResourceDictionary x:Key="Dark">
+          <SolidColorBrush x:Key="WindowSurface">#171B22</SolidColorBrush>
+          <SolidColorBrush x:Key="InsetSurface">#202630</SolidColorBrush>
+          <SolidColorBrush x:Key="DividerBrush">#343D4A</SolidColorBrush>
+          <SolidColorBrush x:Key="Ink">#EDF1F7</SolidColorBrush>
+          <SolidColorBrush x:Key="SecondaryInk">#AAB6C7</SolidColorBrush>
+          <SolidColorBrush x:Key="AccentInk">#A5CAFC</SolidColorBrush>
+        </ResourceDictionary>
+      </ResourceDictionary.ThemeDictionaries>
+    </ResourceDictionary>
+  </Application.Resources>
+  <Application.Styles>
+    <FluentTheme/>
+    <Style Selector="Button.danger /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="#BA343C"/>
+      <Setter Property="BorderBrush" Value="#BA343C"/>
+      <Setter Property="Foreground" Value="White"/>
+    </Style>
+    <Style Selector="Button.danger:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="#A72A32"/>
+      <Setter Property="BorderBrush" Value="#A72A32"/>
+      <Setter Property="Foreground" Value="White"/>
+    </Style>
+    <Style Selector="Button.danger:pressed /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="#8E222A"/>
+      <Setter Property="BorderBrush" Value="#8E222A"/>
+      <Setter Property="Foreground" Value="White"/>
+    </Style>
+    <Style Selector="Border.divider">
+      <Setter Property="Height" Value="1"/>
+      <Setter Property="Background" Value="{DynamicResource DividerBrush}"/>
+    </Style>
+    <Style Selector="TextBlock.muted">
+      <Setter Property="Foreground" Value="{DynamicResource SecondaryInk}"/>
+      <Setter Property="FontSize" Value="12"/>
+    </Style>
+    <Style Selector="TextBlock.heading">
+      <Setter Property="FontWeight" Value="SemiBold"/>
+    </Style>
+    <Style Selector="TextBox.preset">
+      <Setter Property="TextAlignment" Value="Right"/>
+      <Setter Property="MinHeight" Value="28"/>
+      <Setter Property="Padding" Value="7,3"/>
+    </Style>
+    <Style Selector="TextBox.activity">
+      <Setter Property="Foreground" Value="{DynamicResource SecondaryInk}"/>
+      <Setter Property="FontSize" Value="12"/>
+    </Style>
+  </Application.Styles>
+</Application>
